@@ -16,8 +16,12 @@ def calculate(num1, num2, operation):
 
 def main():
     print("Простой калькулятор. Введите два числа и выберите операцию.")
-    num1 = float(input("Введите первое число: "))
-    num2 = float(input("Введите второе число: "))
+    try:
+        num1 = float(input("Введите первое число: "))
+        num2 = float(input("Введите второе число: "))
+    except:
+        print("Не правильный ввод данных!")
+        return
     operation = input("Выберите операцию (+, -, *, /): ")
     result = calculate(num1, num2, operation)
     print(f"Результат: {result}")
